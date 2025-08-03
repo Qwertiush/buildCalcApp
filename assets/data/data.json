@@ -1,0 +1,50 @@
+[
+    {
+        "enviro": "Kitchen", 
+        "body": [ 
+            {
+                "name": "Tiling", "price": 0.22, "unit": "m^2"
+            },
+            {
+                "name": "Wall painting", "price": 5.99,"unit": "m^2"
+            },
+            {
+                "name": "Cabinets assembling", "price": 3.50,"unit": "elements"
+            }
+        ]
+    },
+    {
+        "enviro": "Bathroom",
+         "body": [
+            {
+                "name": "Tiling", "price": 0.29,"unit": "m^2"
+            },
+            {
+                "name": "Wall painting", "price": 5.99,"unit": "m^2"
+            },
+            {
+                "name": "Cabinets assembling", "price": 3.50,"unit": "elements"
+            },
+            {
+                "name": "Hydraulic", "price": 32.50,"unit": "elements"
+            }
+        ]
+    },
+    {
+        "enviro": "Other",
+         "body": [
+            {
+                "name": "Outside Painting", "price": 0.31,"unit": "m^2"
+            },
+            {
+                "name": "Star Wars reconstruction", "price": 5.99,"unit": "m^2"
+            },
+            {
+                "name": "Baking Bread", "price": 3.50,"unit": "elements"
+            },
+            {
+                "name": "Car racing", "price": 32.50,"unit": "elements"
+            }
+        ]
+    }
+]
